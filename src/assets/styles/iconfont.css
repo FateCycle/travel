@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont/iconfont.ttf?t=1765529416485') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/*.icon-arrowleft {*/
+/* color: gray;*/
+/*}*/
+
+/*.icon-arrowleft:before {*/
+/*  content: "\e7ee";*/
+/*}*/
+
+/*.icon-caret-down:before {*/
+/*  content: "\e8ec";*/
+/*}*/
+
+/*.icon-search:before {*/
+/*  content: "\e8ef";*/
+/*}*/
+
